@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --ink: #171719;
+    --charcoal: #29292D;
+    --oxblood: #641F2A;
+    --oxblood-light: #8A3B48;
+    --paper: #F3F1EF;
+    --muted: #AAA5A5;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 68px;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.site-nav {
+    min-height: 68px;
+    background: rgba(23, 23, 25, 0.98);
+}
+
+.navbar-brand {
+    font: 800 1rem 'Manrope', sans-serif;
+    letter-spacing: 0.13em;
+}
+
+.brand-dot {
+    color: var(--oxblood-light);
+}
+
+.nav-link {
+    margin-left: 1rem;
+    color: #D6D2D2 !important;
+    font-size: 0.85rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #FFFFFF !important;
+}
+
