@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tee Finder | Carter Foukas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/site.css" rel="stylesheet">
+    <script defer src="assets/js/tee-finder.js"></script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">CARTER FOUKAS<span class="brand-dot">.</span></a>
+            <a class="nav-link ms-auto" href="boxcar.html">Back to scratch page</a>
+        </div>
+    </nav>
+
+    <main class="section-pad app-wrap">
+        <div class="container">
+            <p class="eyebrow">A SMALL STYLE EXPLORER</p>
+            <h1 class="section-title">Find your everyday tee.</h1>
+            <p class="body-large">
+                Choose what matters to you. The guide will turn your preferences
+                into a simple starting point for fit, color, and styling.
+            </p>
+
+            <div class="app-card mt-4">
+                <div class="row g-4">
+                    <div class="col-lg-7">
+                        <fieldset class="question">
+                            <legend>01 — How do you like your tee to fit?</legend>
+                            <label><input checked name="fit" type="radio" value="relaxed"> Relaxed and easy</label>
+                            <label><input name="fit" type="radio" value="oversized"> Oversized with room to move</label>
+                            <label><input name="fit" type="radio" value="regular"> Clean, regular fit</label>
+                        </fieldset>
+
+                        <fieldset class="question">
+                            <legend>02 — What color feels most like you?</legend>
+                            <label><input checked name="color" type="radio" value="black"> Black — versatile and understated</label>
+                            <label><input name="color" type="radio" value="burgundy"> Burgundy / red — a little more character</label>
+                            <label><input name="color" type="radio" value="neutral"> Neutral — simple and easy to pair</label>
+                        </fieldset>
+
+                        <fieldset class="question">
+                            <legend>03 — What matters most?</legend>
+                            <label><input checked name="priority" type="radio" value="quality"> Quality and feel</label>
+                            <label><input name="priority" type="radio" value="versatility"> Versatility</label>
+                            <label><input name="priority" type="radio" value="silhouette"> The overall silhouette</label>
+                        </fieldset>
+
+                        <button class="btn btn-maroon mt-3" id="findMyTee" type="button">Build my recommendation</button>
+                        <button class="btn btn-outline-secondary mt-3 ms-2" id="resetFinder" type="button">Reset</button>
+                    </div>
+
+                    <div class="col-lg-5">
+                        <div class="recommendation" id="recommendation" aria-live="polite">
+                            <p class="eyebrow">YOUR STARTING POINT</p>
+                            <h2>Everyday Essential</h2>
+                            <p>Choose your preferences and build a recommendation.</p>
+                            <span class="recommendation-tag">STYLE EXPLORER</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="edit-note mt-3">
+                This is a rule-based interactive demonstration built collaboratively
+                with AI. It is not a live AI model, shopping engine, or product inventory.
+            </p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container"><a href="boxcar.html">← Back to the scratch page</a></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
