@@ -3,101 +3,372 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume | Carter Foukas</title>
+    <meta name="description" content="Resume and professional experience">
+    <title>Resume | Carter</title>
+
+    <!-- Bootstrap theme styling is retained through a custom, responsive layout. -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/css/site.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --charcoal: #171719;
+            --panel: #222226;
+            --maroon: #762d3d;
+            --maroon-light: #b66b7b;
+            --cream: #f3f0ec;
+            --muted: #b9b5b3;
+            --line: rgba(255, 255, 255, 0.13);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--charcoal);
+            color: var(--cream);
+            font-family: "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        a {
+            color: var(--maroon-light);
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--cream);
+        }
+
+        .site-nav {
+            background: rgba(23, 23, 25, 0.96);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-brand {
+            color: var(--cream);
+            font-weight: 800;
+            letter-spacing: 0.13em;
+        }
+
+        .navbar-brand span {
+            color: var(--maroon-light);
+        }
+
+        .navbar .nav-link {
+            color: var(--muted);
+            font-size: 0.88rem;
+            letter-spacing: 0.04em;
+            margin-left: 0.8rem;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            color: var(--cream);
+        }
+
+        .resume-wrap {
+            width: min(100% - 2rem, 960px);
+            margin: 4.5rem auto;
+        }
+
+        .resume-heading {
+            border-bottom: 2px solid var(--maroon);
+            padding-bottom: 2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .eyebrow {
+            color: var(--maroon-light);
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(2.7rem, 7vw, 4.8rem);
+            font-weight: 800;
+            letter-spacing: -0.055em;
+            line-height: 1.05;
+            margin: 0.45rem 0 0.8rem;
+        }
+
+        .intro {
+            color: var(--muted);
+            max-width: 690px;
+            font-size: 1.04rem;
+        }
+
+        .resume-section {
+            margin: 0 0 2.8rem;
+        }
+
+        .section-title {
+            color: var(--cream);
+            font-size: 1.08rem;
+            font-weight: 800;
+            letter-spacing: 0.16em;
+            margin-bottom: 1.25rem;
+            text-transform: uppercase;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 48px;
+            height: 3px;
+            background: var(--maroon);
+            margin-top: 0.65rem;
+        }
+
+        .resume-card {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            border-left: 3px solid var(--maroon);
+            border-radius: 5px;
+            margin-bottom: 1rem;
+            padding: 1.35rem 1.5rem;
+        }
+
+        .job-topline {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.35rem 1rem;
+            align-items: baseline;
+        }
+
+        .job-title {
+            font-size: 1.12rem;
+            font-weight: 750;
+            margin: 0;
+        }
+
+        .job-date {
+            color: var(--maroon-light);
+            font-size: 0.83rem;
+            font-weight: 650;
+        }
+
+        .organization {
+            color: var(--muted);
+            font-size: 0.94rem;
+            margin: 0.15rem 0 0.7rem;
+        }
+
+        .resume-card ul {
+            color: #dedad7;
+            margin: 0;
+            padding-left: 1.2rem;
+        }
+
+        .resume-card li {
+            margin: 0.28rem 0;
+        }
+
+        .education-card p {
+            margin: 0.2rem 0;
+        }
+
+        .education-detail {
+            color: var(--muted);
+        }
+
+        .skill-group {
+            margin-bottom: 1rem;
+        }
+
+        .skill-group h3 {
+            color: var(--maroon-light);
+            font-size: 0.93rem;
+            font-weight: 750;
+            margin-bottom: 0.45rem;
+        }
+
+        .skill-list {
+            color: #dedad7;
+            margin: 0;
+        }
+
+        .skill-note {
+            color: var(--muted);
+            font-size: 0.82rem;
+            margin-top: 0.35rem;
+        }
+
+        footer {
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.82rem;
+            padding: 1.5rem 1rem;
+            text-align: center;
+        }
+
+        @media (max-width: 576px) {
+            .resume-wrap {
+                margin: 3rem auto;
+            }
+
+            .resume-card {
+                padding: 1.1rem;
+            }
+
+            .navbar .nav-link {
+                margin-left: 0;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+    <nav class="navbar navbar-expand-lg site-nav navbar-dark">
         <div class="container">
-            <a class="navbar-brand" href="index.html">CARTER FOUKAS<span class="brand-dot">.</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+            <a class="navbar-brand" href="index.html">CARTER<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#siteNavigation" aria-controls="siteNavigation"
+                aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="mainNav">
+
+            <div class="collapse navbar-collapse" id="siteNavigation">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link active" href="resume.html">Resume</a></li>
-                    <li class="nav-item"><a class="nav-link" href="boxcar.html">Scratch page</a></li>
+                    <li class="nav-item"><a class="nav-link" href="boxcar.html">The Everyday Edit</a></li>
                     <li class="nav-item"><a class="nav-link" href="tee-finder.html">Tee Finder</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="page-hero">
-        <div class="container">
-            <p class="eyebrow">EXPERIENCE & SKILLS</p>
-            <h1>Resume<span class="brand-dot">.</span></h1>
-            <p>A snapshot of my education, work experience, and developing interests.</p>
-        </div>
-    </header>
+    <main class="resume-wrap">
+        <header class="resume-heading">
+            <p class="eyebrow">Experience · Creativity · Entrepreneurship</p>
+            <h1>My Resume<span style="color: var(--maroon-light);">.</span></h1>
+            <p class="intro">
+                A developing business professional with hands-on experience in retail,
+                apparel entrepreneurship, brand development, and creative media.
+                Interested in the intersection of business, marketing, and creativity.
+            </p>
+        </header>
 
-    <main class="section-pad">
-        <div class="container resume-layout">
-            <section>
-                <p class="eyebrow">WORK EXPERIENCE</p>
+        <section class="resume-section" aria-labelledby="education-heading">
+            <h2 class="section-title" id="education-heading">Education</h2>
+            <div class="resume-card education-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Brigham Young University</h3>
+                    <span class="job-date">January 2026 – Present</span>
+                </div>
+                <p class="education-detail">Undergraduate Student</p>
+                <p class="education-detail">
+                    Exploring business disciplines, with interests in marketing,
+                    entrepreneurial management, and business management.
+                </p>
+            </div>
+        </section>
 
-                <article class="resume-item">
-                    <h2>Retail Associate</h2>
-                    <p class="resume-org">Vans</p>
-                    <p class="resume-date">June 2026 – Present</p>
-                    <p>Customer-facing retail experience. Specific responsibilities and accomplishments can be added as they are confirmed.</p>
-                </article>
+        <section class="resume-section" aria-labelledby="experience-heading">
+            <h2 class="section-title" id="experience-heading">Work Experience</h2>
 
-                <article class="resume-item">
-                    <h2>Retail Associate</h2>
-                    <p class="resume-org">Old Habits</p>
-                    <p class="resume-date">December 2026 – Present</p>
-                    <p>Retail experience in a clothing-focused environment. Specific responsibilities and accomplishments can be added as they are confirmed.</p>
-                </article>
+            <article class="resume-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Founder &amp; Owner</h3>
+                    <span class="job-date">September 2026 – Present</span>
+                </div>
+                <p class="organization">Boxcar</p>
+                <ul>
+                    <li>Founded and developed an independent apparel brand, shaping its concept, direction, and product vision.</li>
+                    <li>Researched manufacturers, materials, and production options to bring the product from concept to a physical sample/product.</li>
+                    <li>Developed apparel specifications, including fabric weight, material composition, sizing, and garment measurements.</li>
+                    <li>Built the brand's website and oversee ongoing business development and e-commerce presence.</li>
+                </ul>
+            </article>
 
-                <article class="resume-item">
-                    <h2>Founder & Owner</h2>
-                    <p class="resume-org">Boxcar</p>
-                    <p class="resume-date">September 2026 – Present</p>
-                    <p>Developing a blank-fashion brand centered on quality, fit, and simplicity, with involvement in product development, brand direction, and the overall business concept.</p>
-                </article>
+            <article class="resume-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Marketing &amp; Creative Media</h3>
+                    <span class="job-date">September 2026 – Present</span>
+                </div>
+                <p class="organization">Boxcar</p>
+                <ul>
+                    <li>Develop the brand's visual identity, creative direction, and promotional concepts.</li>
+                    <li>Manage social media presence and create content to communicate the brand and its products.</li>
+                    <li>Create graphic designs, apparel mockups, and other visual brand assets.</li>
+                </ul>
+            </article>
 
-                <article class="resume-item">
-                    <h2>Marketing & Media</h2>
-                    <p class="resume-org">Boxcar</p>
-                    <p class="resume-date">September 2026 – Present</p>
-                    <p>Working on brand identity, marketing direction, media, creative concepts, and promotional content.</p>
-                </article>
+            <article class="resume-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Retail Associate</h3>
+                    <span class="job-date">December 2026 – Present</span>
+                </div>
+                <p class="organization">Old Habits</p>
+                <ul>
+                    <li>Assist customers with clothing selections through attentive service and product recommendations.</li>
+                    <li>Support sales through active customer engagement and clear product communication.</li>
+                    <li>Assist with inventory management and maintain an organized retail environment.</li>
+                </ul>
+            </article>
 
-                <article class="resume-item">
-                    <h2>Reconstruction & Pack-Out Work</h2>
-                    <p class="resume-org">Previous work experience</p>
-                    <p>Hands-on experience in reconstruction and pack-out work. Dates and specific responsibilities have not yet been supplied.</p>
-                </article>
-            </section>
+            <article class="resume-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Retail Associate</h3>
+                    <span class="job-date">June 2026 – Present</span>
+                </div>
+                <p class="organization">Vans</p>
+                <ul>
+                    <li>Engage customers through personalized service, product recommendations, and active selling.</li>
+                    <li>Use product knowledge and sales techniques to work toward daily sales quotas.</li>
+                    <li>Build customer relationships through communication and interpersonal skills.</li>
+                    <li>Assist with inventory, shipments, and maintaining an organized store environment.</li>
+                </ul>
+            </article>
 
-            <aside>
-                <div class="info-panel mb-4">
-                    <p class="eyebrow">EDUCATION</p>
-                    <h2>Brigham Young University</h2>
-                    <p><strong>Undergraduate student</strong></p>
-                    <p>Currently exploring business disciplines and preparing to apply to the BYU Marriott School of Business next semester.</p>
-                    <p class="edit-note">Areas of interest: marketing, entrepreneurial management, and business management. No major has been declared.</p>
+            <article class="resume-card">
+                <div class="job-topline">
+                    <h3 class="job-title">Reconstruction &amp; Pack-Out</h3>
+                    <span class="job-date">October 2025 – December 2025</span>
+                </div>
+                <p class="organization">Pacific Pack Out</p>
+                <ul>
+                    <li>Assisted with property restoration and pack-out operations.</li>
+                    <li>Carefully removed, organized, and packaged personal belongings to protect them during restoration and demolition.</li>
+                    <li>Helped prepare properties for demolition while ensuring belongings were safely handled and relocated.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="resume-section" aria-labelledby="skills-heading">
+            <h2 class="section-title" id="skills-heading">Skills</h2>
+            <div class="resume-card">
+                <div class="skill-group">
+                    <h3>Marketing &amp; Business</h3>
+                    <p class="skill-list">Social media marketing · Brand development · Product development · E-commerce</p>
                 </div>
 
-                <div class="info-panel">
-                    <p class="eyebrow">SKILLS & INTERESTS</p>
-                    <ul class="skill-list">
-                        <li>Marketing</li>
-                        <li>Video production</li>
-                        <li>Graphic design</li>
-                        <li>Clothing mockups</li>
-                        <li>Creative vision and direction</li>
-                    </ul>
+                <div class="skill-group">
+                    <h3>Creative &amp; Media</h3>
+                    <p class="skill-list">Graphic design · Video production · Clothing mockups · Creative direction</p>
                 </div>
-            </aside>
-        </div>
+
+                <div class="skill-group">
+                    <h3>Software &amp; Technical</h3>
+                    <p class="skill-list">
+                        Adobe Photoshop · Adobe Illustrator · Adobe Premiere Pro · Shopify ·
+                        Canva · HTML/CSS · Microsoft Excel
+                    </p>
+                    <p class="skill-note">
+                        Working knowledge; experience using these tools for basic projects.
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="container"><a href="index.html">← Back to home</a></div>
+    <footer>
+        <p class="mb-0">Carter's Personal Website · Resume</p>
     </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
