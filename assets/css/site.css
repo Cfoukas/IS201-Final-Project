@@ -46,3 +46,268 @@ body {
     color: #FFFFFF !important;
 }
 
+.hero-section {
+    display: flex;
+    min-height: 650px;
+    align-items: center;
+    padding: 90px 0;
+    background: var(--ink);
+    color: var(--white);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 5rem;
+}
+
+.eyebrow {
+    color: var(--oxblood-light);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.hero-copy h1,
+.page-hero h1 {
+    margin: 1.5rem 0;
+    font: 800 clamp(3.2rem, 7vw, 6.4rem)/0.98 'Manrope', sans-serif;
+    letter-spacing: -0.065em;
+}
+
+.hero-copy h1 span {
+    color: #A85B66;
+}
+
+.hero-lead {
+    max-width: 600px;
+    color: #C8C3C3;
+    font-size: 1.12rem;
+    line-height: 1.8;
+}
+
+.btn-maroon {
+    border: 1px solid var(--oxblood);
+    padding: 0.85rem 1.3rem;
+    background: var(--oxblood);
+    color: var(--white);
+    font-weight: 700;
+}
+
+.btn-maroon:hover {
+    background: #7A2936;
+    color: var(--white);
+}
+
+.btn-outline-light {
+    padding: 0.85rem 1.3rem;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    max-height: 560px;
+    border: 1px solid #494347;
+    object-fit: cover;
+    object-position: center;
+}
+
+.section-pad {
+    padding: 100px 0;
+}
+
+.section-dark {
+    background: #202023;
+    color: var(--white);
+}
+
+.section-title {
+    font: 800 clamp(2.2rem, 4vw, 3.8rem)/1.1 'Manrope', sans-serif;
+    letter-spacing: -0.05em;
+}
+
+.body-large {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+.info-panel {
+    padding: 2rem;
+    border-left: 4px solid var(--oxblood);
+    background: #E7E3E1;
+}
+
+.panel-number {
+    color: var(--oxblood-light);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.info-panel h3 {
+    margin: 1rem 0;
+    font: 800 2rem 'Manrope', sans-serif;
+}
+
+.feature-card {
+    display: block;
+    min-height: 245px;
+    padding: 2rem;
+    border: 1px solid #414146;
+    background: #2D2D31;
+    color: var(--white);
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    background: var(--oxblood);
+    color: var(--white);
+}
+
+.feature-card span {
+    color: #C18A90;
+    font-size: 0.8rem;
+}
+
+.feature-card h3 {
+    margin-top: 2rem;
+    font: 800 1.8rem 'Manrope', sans-serif;
+}
+
+.feature-card p {
+    color: #C6C2C2;
+}
+
+.feature-card b {
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+}
+
+.site-footer {
+    padding: 28px 0;
+    background: #141416;
+    color: #AAA;
+    font-size: 0.8rem;
+}
+
+.site-footer a {
+    color: #C18A90;
+    text-decoration: none;
+}
+
+.page-hero {
+    padding: 90px 0;
+    background: var(--ink);
+    color: var(--white);
+}
+
+.page-hero h1 {
+    font-size: clamp(3.5rem, 7vw, 5.8rem);
+}
+
+.page-hero p:last-child {
+    color: #C6C2C2;
+    font-size: 1.1rem;
+}
+
+.resume-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr;
+    gap: 4rem;
+}
+
+.resume-item {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #D3CECC;
+}
+
+.resume-item h2 {
+    margin: 0;
+    font: 700 1.35rem 'Manrope', sans-serif;
+}
+
+.resume-org {
+    margin: 0.3rem 0;
+    color: var(--oxblood);
+    font-weight: 700;
+}
+
+.resume-item p:last-child {
+    margin: 0;
+    color: #5D5858;
+}
+
+.resume-date {
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.skill-list {
+    padding-left: 1.1rem;
+    line-height: 2;
+}
+
+.edit-note {
+    color: #777;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+.subhead {
+    font: 800 1.8rem 'Manrope', sans-serif;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+@media (max-width: 800px) {
+    .hero-grid,
+    .resume-layout {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+
+    .hero-section {
+        padding: 70px 0;
+    }
+
+    .section-pad {
+        padding: 70px 0;
+    }
+
+    .hero-copy h1 {
+        font-size: 3.5rem;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-grid img {
+        height: auto;
+        max-height: 420px;
+    }
+}
